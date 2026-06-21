@@ -1,0 +1,9 @@
+# Tableau temp / backup files
+*.twb~
+*.bak
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
